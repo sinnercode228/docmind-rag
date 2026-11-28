@@ -267,7 +267,7 @@ docs/           screenshots
 
 Chat history in the web UI is kept in `localStorage` only ([`state/history.ts`](frontend/src/state/history.ts), 30 conversations); the server's `/v1/conversations` endpoints exist, but `DocMindClient` ([`api/types.ts:61-70`](frontend/src/api/types.ts#L61-L70)) has no methods for them, so history does not follow you to another browser.
 
-Built by Грешный Котик ([sinnercode228](https://github.com/sinnercode228) on GitHub). I take freelance work like this: Telegram [@sinnercode](https://t.me/sinnercode). Licence: [MIT](LICENSE).
+Built by sinnercode ([sinnercode228](https://github.com/sinnercode228) on GitHub). Open to full-time and contract roles: Telegram [@sinnercode](https://t.me/sinnercode). Licence: [MIT](LICENSE).
 
 ## Коротко по-русски
 
